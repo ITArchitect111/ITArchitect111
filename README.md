@@ -1,4 +1,4 @@
-<h1 align="center">Hi there! I'm IT Ako pero Bobo</h1>
+<h1 align="center">Hi there! I'm IT Ako pero Pangit</h1>
 <p align="center">🎓 BS in Information Systems 2019-2023 | 💻 IT Technician: • IT Networking • IT Diagramming • Databases Management • Web Development</p>
 
 ---
@@ -31,7 +31,7 @@
 
 ### Connect with Me
 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/IT.ako.pero.bobo)    
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat&logo=facebook&logoColor=white)]([](https://www.facebook.com/itako101))    
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat&logo=github&logoColor=white)](https://github.com/ITArchitect111)
 
 ---
